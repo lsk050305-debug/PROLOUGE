@@ -115,6 +115,7 @@ const INITIAL_USERS = [
     role: "Admin",
     name: "마스터 관리자",
     joinDate: Date.now(),
+    coupons: [],
   },
 ];
 
